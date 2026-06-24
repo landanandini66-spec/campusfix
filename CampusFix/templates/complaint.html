@@ -1,0 +1,103 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Complaint Form</title>
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <div class="container mt-5">
+      <div class="card p-4 shadow">
+        <h2 class="text-primary">Report Complaint</h2>
+
+        <form method="POST" enctype="multipart/form-data">
+          <!-- Complaint Title -->
+
+          <input
+            type="text"
+            name="title"
+            class="form-control mb-3"
+            placeholder="Complaint Title"
+            required
+          />
+
+          <!-- Category -->
+
+          <select name="category" class="form-control mb-3" required>
+            <option value="">Select Complaint Category</option>
+
+            <option>WiFi</option>
+            <option>Fan</option>
+            <option>Light</option>
+            <option>Cleaning</option>
+
+            <option>Water Leakage</option>
+            <option>Electrical Issue</option>
+            <option>Broken Bench</option>
+            <option>Broken Chair</option>
+
+            <option>Projector Not Working</option>
+            <option>Computer System Issue</option>
+            <option>Computer Lab Issue</option>
+            <option>Lab Equipment Issue</option>
+
+            <option>Internet Connectivity</option>
+            <option>Air Conditioner</option>
+            <option>Classroom Maintenance</option>
+
+            <option>Library Maintenance</option>
+            <option>Library Books Issue</option>
+
+            <option>Washroom Cleaning</option>
+            <option>Washroom Maintenance</option>
+
+            <option>Drinking Water Problem</option>
+
+            <option>Canteen Complaint</option>
+            <option>Food Quality Issue</option>
+
+            <option>Hostel Maintenance</option>
+            <option>Hostel Water Issue</option>
+            <option>Hostel Electricity Issue</option>
+
+            <option>Parking Issue</option>
+            <option>Security Concern</option>
+
+            <option>Sports Equipment Issue</option>
+            <option>Garden Maintenance</option>
+
+            <option>Noise Complaint</option>
+            <option>Garbage Disposal</option>
+            <option>Sanitation Issue</option>
+
+            <option>Other</option>
+          </select>
+
+          <!-- Description -->
+
+          <textarea
+            name="description"
+            class="form-control mb-3"
+            rows="5"
+            placeholder="Enter Complaint Description"
+            required
+          ></textarea>
+
+          <!-- Image Upload -->
+
+          <input type="file" name="image" class="form-control mb-3" />
+
+          <!-- Submit Button -->
+
+          <button type="submit" class="btn btn-success">
+            Submit Complaint
+          </button>
+        </form>
+      </div>
+    </div>
+  </body>
+</html>
